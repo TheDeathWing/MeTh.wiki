@@ -83,8 +83,17 @@ Name = OptString("", "Please set an file")
 ```
 And with command set user can set it:
 `set Name *dirname*`
-Should be dir i'll fix it.
-
+If you want user set and directory and it will check use:
+```python
+ combo = OptString("", "Set description")
+```
+combo say to interpreter it will be a directory. But, you can use too:
+```python
+proxylist = OptString("","proxylist please")
+# or Try with
+wordlist = OptString("", "Set value here")
+```
+I'll modify it. I'll add input only for dirs without keywords :)
 **Run function**
 ```python
   def run(self):
