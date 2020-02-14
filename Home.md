@@ -23,15 +23,3 @@ General infomation about MeTH repo and usage. Please contact us for bugs, errors
 <exit> close shell. :)
 ```
 
-## Requirements
-python2.7
-pip2
-PiPy:
-* requests
-* future
-* urllib
-* bs4
-* decorator
-
-## Config modules
-Configs must be on python2.7 with right syntax. Others configs don't will work. Please use right modules :)
