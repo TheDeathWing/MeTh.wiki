@@ -1,6 +1,6 @@
 ## General
-[Home](https://github.com/TheDeathWing/MeTh/wiki/)
+* [Home](https://github.com/TheDeathWing/MeTh/wiki/)
 
-[Installation](https://github.com/TheDeathWing/MeTh/wiki/Installation)
+* [Installation](https://github.com/TheDeathWing/MeTh/wiki/Installation)
 
-[LICENSE](https://github.com/TheDeathWing/MeTh/wiki/license) 
+* [LICENSE](https://github.com/TheDeathWing/MeTh/wiki/license) 
