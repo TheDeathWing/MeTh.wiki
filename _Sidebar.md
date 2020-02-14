@@ -1,4 +1,4 @@
-### General
+## General
 [Home](https://github.com/TheDeathWing/MeTh/wiki/)
 
 [Installation](https://github.com/TheDeathWing/MeTh/wiki/Installation)
